@@ -9,14 +9,23 @@ Your role as students is to actually read the relevant readings and come to clas
 ### Class is Tues 9.30-10.30 in Guthrie 075, keycode 2312
 
 8th Jan – Organization class
+
 15th Jan – David Perkel (neurotransmitters)  
+
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
+
 29th Jan - David Perkel  (optogenetics) 
+
 5th Feb - 
+
 12th Feb – 
+
 19th Feb – NO CLASS
+
 26th Feb – Jenny (cell biology  y/hair cells)
+
 5th Mar – Jenny (Immunochemistry) 
+
 12 Mar – 
 
 
