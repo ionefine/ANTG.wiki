@@ -11,6 +11,7 @@ Your role as students is to actually read the relevant readings and come to clas
 8th Jan – Organization class
 
 15th Jan – David Perkel (neurotransmitters)  
+The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. The book is in UW libraries, I'll try to post a pdf soon.
 
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
 
