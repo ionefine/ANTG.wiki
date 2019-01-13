@@ -10,7 +10,8 @@ Your role as students is to actually read the relevant readings and come to clas
 
 8th Jan – Organization class
 
-15th Jan – Github!
+15th Jan – Github! I will be organazing the class around [this](https://guides.github.com/activities/hello-world/) tutorial
+
 
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
 
