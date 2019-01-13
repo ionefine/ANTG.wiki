@@ -10,16 +10,16 @@ Your role as students is to actually read the relevant readings and come to clas
 
 8th Jan – Organization class
 
-15th Jan – David Perkel (neurotransmitters)  
-The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. The book is in UW libraries, I'll try to post a pdf soon.
+15th Jan – 
 
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
 
-29th Jan - David Perkel  (optogenetics) 
+29th Jan - David Perkel (neurotransmitters)  
+The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. The book is in UW libraries, I'll try to post a pdf soon.
 
-5th Feb - 
+5th Feb - David Perkel  (optogenetics) 
 
-12th Feb – 
+12th Feb – David Perkel  (midbrain) 
 
 19th Feb – NO CLASS
 
@@ -27,6 +27,4 @@ The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGr
 
 5th Mar – Jenny (Immunochemistry) 
 
-12 Mar – 
-
-
+12 Mar – Ione, Cortical maps
