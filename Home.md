@@ -23,8 +23,8 @@ The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGr
 
 19th Feb – NO CLASS
 
-26th Feb – Jenny (cell biology  y/hair cells)
+26th Feb – Jennifer Stone (cell biology  y/hair cells)
 
-5th Mar – Jenny (Immunochemistry) 
+5th Mar – Jennifer Stone (Immunochemistry) 
 
-12 Mar – Ione, Cortical maps
+12 Mar – Ione Fine, Cortical maps
