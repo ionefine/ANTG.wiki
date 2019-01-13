@@ -10,7 +10,7 @@ Your role as students is to actually read the relevant readings and come to clas
 
 8th Jan – Organization class
 
-15th Jan – 
+15th Jan – Github!
 
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
 
