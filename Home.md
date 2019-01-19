@@ -1,13 +1,12 @@
-Welcome to the ANTG Journal club wiki.
+# WINTER 2018
 
-Every Tuesday, 9:30-10.20 am in Guthrie 079
+### Class is Tues 9.30-10.30 in Guthrie 075, keycode 2312
+
+##Welcome to the ANTG Journal club wiki.
 
 Your role as students is to actually read the relevant [readings](https://github.com/ionefine/ANTG/tree/master/ANTG%20WIN%202018%20papers) and come to class prepared with questions.
 It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
 
-# WINTER 2018
-
-### Class is Tues 9.30-10.30 in Guthrie 075, keycode 2312
 
 8th Jan – Organization class
 
