@@ -13,11 +13,14 @@ It's better if you submit your questions beforehand [here](https://github.com/io
 15th Jan – Github! I will be organizing the class around [this](https://guides.github.com/activities/hello-world/) tutorial
 
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
-Cox et al review
-Gene targeting in mice review
+
+* Cox et al review
+
+* Gene targeting in mice review
  
-29th Jan - David Perkel (neurotransmitters)  
-The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. 
+29th Jan - David Perkel (neurotransmitters)
+  
+* Chapter 13: neurotransmitters.  Eric R. Kandel, 2013 New York: McGraw-Hill, 
 
 
 5th Feb - David Perkel  (optogenetics) 
