@@ -3,6 +3,7 @@ Welcome to the ANTG Journal club wiki.
 Every Tuesday, 9:30-10.20 am in Guthrie 079
 
 Your role as students is to actually read the relevant readings and come to class prepared with questions.
+It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
 
 # WINTER 2018
 
@@ -12,11 +13,13 @@ Your role as students is to actually read the relevant readings and come to clas
 
 15th Jan – Github! I will be organizing the class around [this](https://guides.github.com/activities/hello-world/) tutorial
 
-
 22nd Jan – Olivia Bermingham-McDonogh (Genetics)
-
+Cox et al review
+Gene targeting in mice review
+ 
 29th Jan - David Perkel (neurotransmitters)  
-The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. The book is in UW libraries, I'll try to post a pdf soon.
+The reading is Principles of neural science, Eric R. Kandel, 2013 New York: McGraw-Hill, Chapter 13: neurotransmitters. 
+
 
 5th Feb - David Perkel  (optogenetics) 
 
