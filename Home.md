@@ -2,7 +2,7 @@ Welcome to the ANTG Journal club wiki.
 
 Every Tuesday, 9:30-10.20 am in Guthrie 079
 
-Your role as students is to actually read the relevant readings and come to class prepared with questions.
+Your role as students is to actually read the relevant [readings](https://github.com/ionefine/ANTG/tree/master/ANTG%20WIN%202018%20papers) and come to class prepared with questions.
 It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
 
 # WINTER 2018
