@@ -24,6 +24,7 @@ It's better if you submit your questions beforehand [here](https://github.com/io
 
 
 5th Feb - David Perkel  (optogenetics) 
+Review paper here https://www.cell.com/neuron/fulltext/S0896-6273(11)00504-6
 
 12th Feb – David Perkel  (midbrain) 
 
