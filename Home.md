@@ -32,9 +32,9 @@ Review paper here https://www.cell.com/neuron/fulltext/S0896-6273(11)00504-6
 
 26th Feb – Jennifer Stone (cell biology/hair cells)
 
-https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-immunohistochemistry.html
-
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2832341/
+
+https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-immunohistochemistry.html
 
 http://www.jneurosci.org/content/32/41/14288.long
 
