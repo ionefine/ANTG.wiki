@@ -32,11 +32,15 @@ Review paper here https://www.cell.com/neuron/fulltext/S0896-6273(11)00504-6
 
 26th Feb – Jennifer Stone (cell biology/hair cells)
 
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2832341/
+First paper: Review paper.  Read it all; we will discuss these concepts in class
+“Perspectives on defining cell types in the brain" by Mukamel and Ngaim 2019
+https://www.sciencedirect.com/science/article/abs/pii/S0959438818301818?via%3Dihub
 
-https://www.thermofisher.com/us/en/home/life-science/protein-biology/protein-biology-learning-center/protein-biology-resource-library/pierce-protein-methods/overview-immunohistochemistry.html
+Second paper: Research paper. Read through to the best of their ability
+"Characterization of spatial and temporal development of type I and type II hair cells…” by McInturff et al. 2018
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262869/
 
-http://www.jneurosci.org/content/32/41/14288.long
+
 
 
 5th Mar – Jennifer Stone (Immunochemistry) 
