@@ -40,9 +40,11 @@ Second paper: Research paper. Read through to the best of their ability
 "Characterization of spatial and temporal development of type I and type II hair cells…” by McInturff et al. 2018
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262869/
 
+5th Mar – Jennifer Stone (Genetics)
+[Gene therapy restores auditory and vestibular function in a mouse model of Usher syndrome type 1c](https://www.nature.com/articles/nbt.3801)
 
+[Sound Strategies for Hearing Restoration](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4148779/)
 
-
-5th Mar – Jennifer Stone (Immunochemistry) 
+ 
 
 12 Mar – Ione Fine, Cortical maps
