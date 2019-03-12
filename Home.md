@@ -16,25 +16,30 @@ Moore Chapter 2  - Thresholds
 
 3. April 16
 Moore Chapter 3 - Frequency selectivity
-Tonotopic maps in cortex (Brewer and Barton https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045)
+
+Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
 3. April 23 
 Moore Chapter 4 - Loudness
 
 4. April 30
 Moore Chapter 5 - Temporal processing
+
 5. May 7
 Moore Chapter 6 - Pitch processing
+
 6. May 14
- Moore Chapter 7 - Space perception
+Moore Chapter 7 - Space perception
 
 7. May 21
 Moore Chapter 8 - Auditory pattern and object perception
+
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
 
-8. May 28- Moore Chapters 9 - Speech perception
-9. June 4 - Language (guest speaker Chantel Prat)
+8. May 28- Moore 
+Chapter 9 - Speech perception
 
+9. June 4 - Language (guest speaker Chantel Prat)
 
 
 # WINTER 2018
