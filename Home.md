@@ -7,50 +7,51 @@
 Your role as students is to actually read the relevant [readings(https://github.com/ionefine/ANTG/tree/master/ANTG%20WIN%202018%20papers) (found in the code section of the wiki) and come to class prepared with questions.
 It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
 
-1. April 2
-
+### 1. April 2
 
 Moore Chapter 1 - Nature of Sound. 
 
 ICA source separation
 
-2. April 9 
+### 2. April 9 
 
 Moore Chapter 2  - Thresholds
 
-3. April 16
+### 3. April 16
 
 Moore Chapter 3 - Frequency selectivity
 
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
-3. April 23 
+### 4. April 23 
 
 Moore Chapter 4 - Loudness
 
-4. April 30
+### 5. April 30
 
 Moore Chapter 5 - Temporal processing
 
-5. May 7
+### 6. May 7
 
 Moore Chapter 6 - Pitch processing
 
-6. May 14
+### 7. May 14
 
 Moore Chapter 7 - Space perception
 
-7. May 21
+### 8. May 21
 
 Moore Chapter 8 - Auditory pattern and object perception
 
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
 
-8. May 28- Moore 
+### 9. May 28 
 
-Chapter 9 - Speech perception
+Moore Chapter 9 - Speech perception
 
-9. June 4 - Language (guest speaker Chantel Prat)
+### 10. June 4
+
+Language (guest speaker Chantel Prat)
 
 # WINTER 2018
 
