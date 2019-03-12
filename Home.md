@@ -7,21 +7,35 @@
 Your role as students is to actually read the relevant [readings(https://github.com/ionefine/ANTG/tree/master/ANTG%20WIN%202018%20papers) (found in the code section of the wiki) and come to class prepared with questions.
 It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
 
+PCA - limits of orthogonality (Elle O'Brian)
+Difficulties, whitening second order statistics
+ICA - use cases  (blind source separation)
+Pitch review Oxenham
+Erik Frederick Gallun 
+Basis functions. Spectrotemporal tuning, STRF (limits of reverse correlation) animal models, Sharma) Moerel (Tristram)
+Maps (brewer; Saenz)
+2 classes on clustering (josh McDermott, environmental sounds; Torston dau vowels, Elle O'Brian)
+Multidimensional scaling (vowel sounds)
+
+
 ### 1. April 2
 
 Moore Chapter 1 - Nature of Sound. 
 
-ICA source separation
+PCA
+
 
 ### 2. April 9 
 
-Moore Chapter 2  - Thresholds
+ICA
 
 ### 3. April 16
 
-Moore Chapter 3 - Frequency selectivity
+Moore Chapter 2-4  
+
 
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
+
 
 ### 4. April 23 
 
