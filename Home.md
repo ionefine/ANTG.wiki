@@ -4,68 +4,47 @@
 
 ## Welcome to the ANTG Journal club wiki.
 
-Your role as students is to actually read the relevant [readings(https://github.com/ionefine/ANTG/tree/master/ANTG%20WIN%202018%20papers) (found in the code section of the wiki) and come to class prepared with questions.
-It's better if you submit your questions beforehand [here](https://github.com/ionefine/ANTG/wiki/WINTER-2018-Questions) so the presenter can be prepared to answer them.
+Your role as students is to actually read the relevant readings and come to class prepared with questions.
 
-PCA - limits of orthogonality (Elle O'Brian)
-Difficulties, whitening second order statistics
-ICA - use cases  (blind source separation)
-Pitch review Oxenham
-Erik Frederick Gallun 
-Basis functions. Spectrotemporal tuning, STRF (limits of reverse correlation) animal models, Sharma) Moerel (Tristram)
-Maps (brewer; Saenz)
-2 classes on clustering (josh McDermott, environmental sounds; Torston dau vowels, Elle O'Brian)
-Multidimensional scaling (vowel sounds)
+### 1. April 2 Basic PCA: Elle O'Brian
+[A tutorial on PCA, John Shlens](https://arxiv.org/abs/1404.1100)
 
+### April 9 
+Limits of PCA. Introduction to ICA
 
-### 1. April 2
+### April 16. 
+[Learning the higher order structure of a natural sound, Bell and Sejnowski](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.5716&rep=rep1&type=pdf)
 
-Moore Chapter 1 - Nature of Sound. 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/
 
-PCA
+### 4. April 23 Pitch (KC?)
+[Pitch Perception and Auditory Stream Segregation: Implications for Hearing Loss and Cochlear Implants](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/)
 
+### 5. April 30. Reverse correlations and the STRF
 
-### 2. April 9 
-
-ICA
-
-### 3. April 16
-
-Moore Chapter 2-4  
-
-
+### 6. May 7 Measuring spectrotemporal profiles in humans using BOLD (Ione)
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
 
-### 4. April 23 
-
-Moore Chapter 4 - Loudness
-
-### 5. April 30
-
-Moore Chapter 5 - Temporal processing
-
-### 6. May 7
-
-Moore Chapter 6 - Pitch processing
-
-### 7. May 14
-
-Moore Chapter 7 - Space perception
-
-### 8. May 21
-
-Moore Chapter 8 - Auditory pattern and object perception
-
+### 7. May 1. Spectrotemporal receptive fields (Ione)
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
 
-### 9. May 28 
+### 8. May 21. Clustering
 
-Moore Chapter 9 - Speech perception
+### 9. May 28. Applications of clustering
 
-### 10. June 4
+### 10. June 4 Language (guest speaker Chantel Prat)
 
-Language (guest speaker Chantel Prat)
+References to check up on
+
+2 classes on clustering (josh McDermott, 
+environmental sounds; Torston dau vowels, Elle O'Brian)
+Multidimensional scaling (vowel sounds) 
+
+
+
+
+
 
 # WINTER 2018
 
