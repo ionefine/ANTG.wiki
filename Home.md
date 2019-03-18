@@ -35,7 +35,7 @@ Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/
 
 ### 9. May 28. Applications of clustering
 _Now let's see if we have a deeper understanding of this paper._
-[Computational analysis of microarray data - first reading](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Quackenbush.pdf)
+[Computational analysis of microarray data - second reading](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Quackenbush.pdf)
 
 ### 10. June 4 Planning meeting
 
