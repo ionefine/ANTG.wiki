@@ -22,9 +22,14 @@ _I am going to try an experiment - we are going to read this paper at the beginn
 [Pitch Perception and Auditory Stream Segregation: Implications for Hearing Loss and Cochlear Implants](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/)
 
 ### 5. April 30. Reverse correlations and the STRF, neurophysiology
+
 [Depireax J Neurophys 2001](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Depireax_J%20Neurophys2001.pdf)
 
+[Sadogapan J Neuroscience 2009](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Sadogopan_JNeuro2009.pdf)
+
 ### 6. May 7 Auditory cortex in humans using BOLD (Ione)
+[Tonotopic maps Saenz 2004](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Saenz_HR2014.pdf)
+
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
 ### 7. May 1. Spectrotemporal receptive fields with BOLD (Ione)
