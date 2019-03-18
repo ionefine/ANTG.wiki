@@ -12,24 +12,25 @@ Your role as students is to actually read the relevant readings and come to clas
 ### April 9 
 Limits of PCA. Introduction to ICA
 
-### April 16. 
+### April 16. Application of ICA 
 [Learning the higher order structure of a natural sound, Bell and Sejnowski](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.5716&rep=rep1&type=pdf)
 
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/
 
 ### 4. April 23 Pitch (KC?)
 [Pitch Perception and Auditory Stream Segregation: Implications for Hearing Loss and Cochlear Implants](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/)
 
-### 5. April 30. Reverse correlations and the STRF
+### 5. April 30. Reverse correlations and the STRF, neurophysiology
+[Depireax J Neurophys 2001](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Depireax_J%20Neurophys2001.pdf)
 
-### 6. May 7 Measuring spectrotemporal profiles in humans using BOLD (Ione)
+### 6. May 7 Auditory cortex in humans using BOLD (Ione)
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
 
-### 7. May 1. Spectrotemporal receptive fields (Ione)
+### 7. May 1. Spectrotemporal receptive fields with BOLD (Ione)
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
 
 ### 8. May 21. Clustering
+[Chater 2 of Witten: Introduction 2 Statistical Learning](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Witten_Intro2StatsLearning.pdf)
 
 ### 9. May 28. Applications of clustering
 
