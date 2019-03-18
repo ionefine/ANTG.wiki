@@ -6,13 +6,13 @@
 
 Your role as students is to actually read the relevant readings and come to class prepared with questions.
 
-### 1. April 2 Basic PCA: Elle O'Brian
+### 1. April 2 Basic PCA: Lead: Elle O'Brian
 [A tutorial on PCA, John Shlens](https://arxiv.org/abs/1404.1100)
 
 _I am going to try an experiment - we are going to read this paper at the beginning of class and then again at the end, and see if we have a deeper understanding of it._
 [Computational analysis of microarray data - first reading](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Quackenbush.pdf)
 
-### April 9 Limits of PCA. Introduction to ICA
+### April 9 Limits of PCA. Introduction to ICA, Lead: Michael Beyeler
 [A tutorial on ICA, John Shlens](https://arxiv.org/abs/1404.2986)
 
 ### April 16. Application of ICA 
