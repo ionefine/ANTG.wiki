@@ -9,12 +9,14 @@ Your role as students is to actually read the relevant readings and come to clas
 ### 1. April 2 Basic PCA: Elle O'Brian
 [A tutorial on PCA, John Shlens](https://arxiv.org/abs/1404.1100)
 
-### April 9 
-Limits of PCA. Introduction to ICA
+_I am going to try an experiment - we are going to read this paper at the beginning of class and then again at the end, and see if we have a deeper understanding of it._
+[Computational analysis of microarray data - first reading](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Quackenbush.pdf)
+
+### April 9 Limits of PCA. Introduction to ICA
+[A tutorial on ICA, John Shlens](https://arxiv.org/abs/1404.2986)
 
 ### April 16. Application of ICA 
 [Learning the higher order structure of a natural sound, Bell and Sejnowski](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.5716&rep=rep1&type=pdf)
-
 
 ### 4. April 23 Pitch (KC?)
 [Pitch Perception and Auditory Stream Segregation: Implications for Hearing Loss and Cochlear Implants](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/)
@@ -25,7 +27,6 @@ Limits of PCA. Introduction to ICA
 ### 6. May 7 Auditory cortex in humans using BOLD (Ione)
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
-
 ### 7. May 1. Spectrotemporal receptive fields with BOLD (Ione)
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
 
@@ -33,17 +34,10 @@ Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/
 [Chater 2 of Witten: Introduction 2 Statistical Learning](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Witten_Intro2StatsLearning.pdf)
 
 ### 9. May 28. Applications of clustering
+_Now let's see if we have a deeper understanding of this paper._
+[Computational analysis of microarray data - first reading](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Quackenbush.pdf)
 
-### 10. June 4 Language (guest speaker Chantel Prat)
-
-References to check up on
-
-2 classes on clustering (josh McDermott, 
-environmental sounds; Torston dau vowels, Elle O'Brian)
-Multidimensional scaling (vowel sounds) 
-
-
-
+### 10. June 4 Planning meeting
 
 
 
