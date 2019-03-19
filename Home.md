@@ -18,7 +18,7 @@ _I am going to try an experiment - we are going to read this paper at the beginn
 ### April 16. Application of ICA 
 [Learning the higher order structure of a natural sound, Bell and Sejnowski](citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.53.5716&rep=rep1&type=pdf)
 
-### 4. April 23 Pitch (KC?)
+### 4. April 23 Pitch (KC Lee)
 [Pitch Perception and Auditory Stream Segregation: Implications for Hearing Loss and Cochlear Implants](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901529/)
 
 ### 5. April 30. Reverse correlations and the STRF, neurophysiology
