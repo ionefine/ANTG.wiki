@@ -1,6 +1,6 @@
 # SPRING 2019
 
-### Class is Tues 9.30-10.30 in Guthrie 075, keycode 2312
+### Class is Tues 10.30-11.20 in Guthrie 075, keycode 2312
 
 ## Welcome to the ANTG Journal club wiki.
 
