@@ -29,11 +29,8 @@ _I am going to try an experiment - we are going to read this paper at the beginn
 
 Tonotopic maps in cortex ([Brewer and Barton](https://www.annualreviews.org/doi/full/10.1146/annurev-neuro-070815-014045))
 
-### 7. May 1. Spectrotemporal receptive fields with BOLD (Ione)
+### 8. May 21. Spectrotemporal receptive fields with BOLD (Ione)
 [Santoro et al. PNAS 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5422795/)
-
-### 8. May 21. Clustering
-[Chater 2 of Witten: Introduction 2 Statistical Learning](https://github.com/ionefine/ANTG/blob/master/ANTG%20SPR%202019%20papers/Witten_Intro2StatsLearning.pdf)
 
 ### 9. May 28. Reverse correlations and the STRF, neurophysiology
 
