@@ -1,8 +1,7 @@
-# Welcome to the Vision Training Grant journal club (VTG) & Vision Journal Club (VJC) wiki.
+# Welcome to the Auditory Neuroscience Training Grant journal club wiki.
 
-For questions about VTG events contact Anitha Pasupathy pasupat uw.edu or Wyeth Bair Wyeth Bair wyeth0 uw.edu
 
-For questions about VJC events, contact ionefine uw.edu
+For questions, contact ionefine uw.edu
 
 ## Autumn quarter 2019
 
@@ -12,12 +11,11 @@ For questions about VJC events, contact ionefine uw.edu
 
 ### Week 2: Thurs Oct 3, 9.30 am Guthrie 211. 
 
-David Raible
+KC Lee
 
 ### Week 3: Thurs Oct 10, 9.30 am Guthrie 211. 
 
 David Perkel
-
 
 ### Week 4: Thurs Oct 17, 9.30 am Guthrie 211.
 
@@ -32,19 +30,20 @@ David Gire
 Olivia Bermingham-McDonogh
 
 ### Week 7: VJC: Thurs Nov 7, 12 pm Guthrie 211.
-Leaders: Ramkumar Sabesan & ???
-Hurvich, L. M., & Jameson, D. (1957). An opponent-process theory of color vision. Psychological review, 64(6p1), 384. 
 
 ### Week 8: VJC: Thurs Nov 14, 12 pm Guthrie 211.
-Leaders: Ramkumar Sabesan & ???
-PAPER TBD
 
-### Week 9:* VTC *: Thurs Nov 21, Thurs Sep 26, 3.30 pm in H512.
+James Phillips
 
-### Week 10: VJC: Thurs Dec 5, 12 pm Guthrie 211.
-TBD
+### Week 9: VTC Thurs Nov 21, Thurs Sep 26, 9.30 am 
 
-### * Bonus VTG *: Thurs Dec 19 3.30pm in H512.
+Andrew Brown
+
+### Week 10: VJC: Thurs Dec 5, 9.30 am Guthrie 211.
+ 
+David Raible
+
+
 
 # * * * Past events * * *
 
