@@ -13,7 +13,7 @@ For questions, contact ionefine uw.edu
 
 ### Week 2: Thurs Oct 3, 9.30 am Guthrie 211. 
 
-KC Lee
+KC Lee, reading is [here](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall%202019%20papers/lee%20acoustics%20today%202017.pdf)
 
 ### Week 3: Thurs Oct 10, 9.30 am Guthrie 211. 
 
