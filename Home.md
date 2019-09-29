@@ -5,6 +5,8 @@ For questions, contact ionefine uw.edu
 
 ## Autumn quarter 2019
 
+### Guthrie 211 9.30-10.20
+
 ### Week 1: Thurs Sep 26
 
 **NO CLASS ANTG RETREAT**
