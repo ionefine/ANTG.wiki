@@ -31,17 +31,19 @@ David Gire
 
 Olivia Bermingham-McDonogh
 
-### Week 7: VJC: Thurs Nov 7, 12 pm Guthrie 211.
+### Week 7:  Thurs Nov 7, 9.30 am Guthrie 211.
 
-### Week 8: VJC: Thurs Nov 14, 12 pm Guthrie 211.
+Ione Fine
+
+### Week 8:  Thurs Nov 14, 9.30 am Guthrie 211.
 
 James Phillips
 
-### Week 9: VTC Thurs Nov 21, Thurs Sep 26, 9.30 am 
+### Week 9: Thurs Nov 21,  9.30 am Guthrie 211.
 
 Andrew Brown
 
-### Week 10: VJC: Thurs Dec 5, 9.30 am Guthrie 211.
+### Week 10: Thurs Dec 5, 9.30 am Guthrie 211.
  
 David Raible
 
