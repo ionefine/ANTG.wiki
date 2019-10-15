@@ -22,6 +22,7 @@ David Perkel
 ### Week 4: Thurs Oct 17, 9.30 am Guthrie 211.
 
 Jay Rubenstein
+Class reading is [here](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall%202019%20papers/Rubenstein_COpinNeurobiology1999.pdf)
 
 ### Week 5: Thurs Oct 24, 9.30 am Guthrie 211.
 
