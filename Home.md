@@ -28,13 +28,19 @@ Class reading is [here](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall
 
 David Gire
 
+Class reading is [Mafra-Neto and Carde](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall%202019%20papers/Mafra-Neto%20and%20Carde.pdf)
+
 ### Week 6: Thurs Oct 31, 9.30 am Guthrie 211.
 
 Olivia Bermingham-McDonogh
 
+Class reading is [Slowik and Bermingham-Mc-Donogh](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall%202019%20papers/Slowik%26Bermingham-McDonogh_Notch_review.pdf)
+
 ### Week 7:  Thurs Nov 7, 9.30 am Guthrie 211.
 
 Ione Fine
+
+Class paper is [Huber et al. ](https://github.com/ionefine/ANTG/blob/master/ANTG%20Fall%202019%20papers/Huber_JNeurosci.pdf)
 
 ### Week 8:  Thurs Nov 14, 9.30 am Guthrie 211.
 
